@@ -6,7 +6,7 @@ Choisis ce que chaque objet de ta base coûte en électricité dans No Man's Sky
 
 ## Choisis ton tarif
 
-Sans aucun outil, tout consomme la moitié du jeu. [Startuner](https://github.com/clement669/nms-mod-config-menu) (gratuit) ajoute les quatre tarifs et un réglage pour chaque objet :
+Sans aucun outil, tout consomme la moitié du jeu. [Startuner](https://github.com/asterhall-nms/startuner) (gratuit) ajoute les quatre tarifs et un réglage pour chaque objet :
 
 | Tarif | Consommation |
 | --- | --- |
@@ -26,7 +26,7 @@ Sans aucun outil, tout consomme la moitié du jeu. [Startuner](https://github.co
 
 Ferme d'abord le jeu, et garde une copie de ta sauvegarde.
 
-**Tu l'as déjà ?** Startuner et [Asterhall](https://github.com/clement669/asterhall) peuvent tous les deux ajouter ce mod. Si l'un d'eux l'a fait, ne l'installe pas une deuxième fois.
+**Tu l'as déjà ?** Startuner et [Asterhall](https://github.com/asterhall-nms/asterhall) peuvent tous les deux ajouter ce mod. Si l'un d'eux l'a fait, ne l'installe pas une deuxième fois.
 
 ## Vérifier ton téléchargement (facultatif)
 

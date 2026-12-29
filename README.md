@@ -6,7 +6,7 @@ Choose how much power each item in your No Man's Sky base costs, from the bigges
 
 ## Pick your rate
 
-Without any tool, everything uses half the game's power. [Startuner](https://github.com/clement669/nms-mod-config-menu) (free) adds the four rates and a setting for each object:
+Without any tool, everything uses half the game's power. [Startuner](https://github.com/asterhall-nms/startuner) (free) adds the four rates and a setting for each object:
 
 | Rate | Power use |
 | --- | --- |
@@ -26,7 +26,7 @@ Avoid 0: the object might stop reacting to switches.
 
 Close the game first, and keep a copy of your save.
 
-**Already have it?** Startuner and [Asterhall](https://github.com/clement669/asterhall) can both add this mod for you. If one of them did, don't install it again.
+**Already have it?** Startuner and [Asterhall](https://github.com/asterhall-nms/asterhall) can both add this mod for you. If one of them did, don't install it again.
 
 ## Check your download (optional)
 
