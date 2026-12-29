@@ -1,0 +1,38 @@
+name: Publier
+# Vérifie chaque changement. Sur main, et seulement si le dépôt est public, publie une version quand NOUVEAUTES.md commence par un nouveau numéro.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  public: # le dépôt vient d'être rendu public : la première version part
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+concurrency:
+  group: publier-${{ github.ref }}
+jobs:
+  mod:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MOD: "No Mans Bill"
+      ZIP: No-Mans-Bill
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/preparer.py
+      - if: github.ref == 'refs/heads/main' && !github.event.repository.private
+        id: v
+        run: |
+          v=$(cat version.txt)
+          if gh release view "v$v" >/dev/null 2>&1; then echo "Version $v déjà publiée"; exit 0; fi
+          echo "v=$v" >> "$GITHUB_OUTPUT"
+      # Preuve d'origine : relie les fichiers publiés à ce dépôt et à ce commit.
+      - if: steps.v.outputs.v
+        uses: actions/attest@v4
+        with:
+          subject-path: sortie/*.zip
+      - if: steps.v.outputs.v
+        run: gh release create "v${{ steps.v.outputs.v }}" sortie/*.zip --title "Version ${{ steps.v.outputs.v }}" --notes-file notes.txt
